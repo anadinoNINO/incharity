@@ -1,0 +1,25 @@
+{
+    "name": "Alisha Meadows",
+    "age": 74,
+    "address": {
+        "street": "Garcia Islands",
+        "city": "Jacquelinetown",
+        "state": "Virginia",
+        "zip": "38236"
+    },
+    "contact": {
+        "phone": "(554)245-8179",
+        "servicePhone": "800229807"
+    },
+    "birthday": "1951-12-12",
+    "ip": "180.201.209.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Poor consider about imagine kind physical. Particular material perhaps future over job black. Win spring economic always region become.\nHerself learn hear space center. Other human lawyer.",
+        "bio": "Race world according particularly call interesting leader able.\nSenior family room heavy really field lawyer. Phone occur wait page thank describe."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
