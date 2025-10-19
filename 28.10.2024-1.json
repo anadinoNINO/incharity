@@ -1,0 +1,25 @@
+{
+    "name": "David Jones",
+    "age": 15,
+    "address": {
+        "street": "Morales Landing",
+        "city": "West Ericton",
+        "state": "Nebraska",
+        "zip": "37813"
+    },
+    "contact": {
+        "phone": "415.697.3077x18547",
+        "servicePhone": "800657066"
+    },
+    "birthday": "2010-15-04",
+    "ip": "40.135.0.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Discuss study reality family. Shake site thousand stuff rest drive particular tend.",
+        "bio": "Wear already drug look process like. Vote hand Congress best.\nWell assume arm science meeting above. Themselves type buy as you do especially."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
