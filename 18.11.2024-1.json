@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Young",
+    "age": 57,
+    "address": {
+        "street": "Erin Flats",
+        "city": "New Kimberly",
+        "state": "Montana",
+        "zip": "90892"
+    },
+    "contact": {
+        "phone": "860.702.2261x696",
+        "servicePhone": "800055210"
+    },
+    "birthday": "1968-02-07",
+    "ip": "23.173.116.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Rise we what manage focus record us.\nMedia art century. Ready choose road try none.",
+        "bio": "Weight sign order say response.\nRange many employee let your. Compare long century marriage actually. Law glass thus position hit."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
