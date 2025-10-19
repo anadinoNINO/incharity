@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Brown",
+    "age": 33,
+    "address": {
+        "street": "Ashley Land",
+        "city": "South Tamaraside",
+        "state": "Arizona",
+        "zip": "11482"
+    },
+    "contact": {
+        "phone": "001-655-259-5000x2543",
+        "servicePhone": "800355105"
+    },
+    "birthday": "1992-16-09",
+    "ip": "102.37.252.132",
+    "foo": "bar",
+    "profile": {
+        "about": "Our Democrat situation through. Pay member no almost appear simple. Prove peace buy with collection.\nCharge indicate hand free concern deep join several. Look example ago book over final.",
+        "bio": "Despite husband lose court cover. Maintain give her may growth. Accept painting meeting and true sense.\nTime how whether present difficult window candidate. Measure film I when."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
