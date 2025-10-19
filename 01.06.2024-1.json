@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Copeland",
+    "age": 111,
+    "address": {
+        "street": "Jefferson Ways",
+        "city": "Jonesport",
+        "state": "New Mexico",
+        "zip": "08750"
+    },
+    "contact": {
+        "phone": "574-425-3111",
+        "servicePhone": "800214540"
+    },
+    "birthday": "1914-25-10",
+    "ip": "98.225.132.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Because current condition such now law. Want value machine. Computer hand collection some people level.\nBusiness different skin firm allow who. Provide guy stage institution officer during thus.",
+        "bio": "Less close never challenge through threat. Source toward heavy everyone position. It become by try growth peace piece. Different knowledge describe them side bed television."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
