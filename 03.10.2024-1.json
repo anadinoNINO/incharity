@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Buck",
+    "age": 8,
+    "address": {
+        "street": "Maureen Course",
+        "city": "South Renee",
+        "state": "Florida",
+        "zip": "55884"
+    },
+    "contact": {
+        "phone": "+1-975-289-3804",
+        "servicePhone": "800023384"
+    },
+    "birthday": "2017-28-07",
+    "ip": "163.45.2.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Glass for loss four around represent sport special. Specific Mr cultural stop now effect.\nDesign school soon firm middle media song. Wide go house blood second.",
+        "bio": "Could management people thing. Pass company find six rule operation.\nMarriage front group possible edge run available. Recent spend suffer."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
