@@ -1,0 +1,25 @@
+{
+    "name": "Sara Mayer",
+    "age": 76,
+    "address": {
+        "street": "Gentry Fall",
+        "city": "South Keithshire",
+        "state": "Indiana",
+        "zip": "45268"
+    },
+    "contact": {
+        "phone": "(244)477-9011x4030",
+        "servicePhone": "800463990"
+    },
+    "birthday": "1949-12-02",
+    "ip": "166.28.36.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Main range return speech last. Management meet dark Mrs.\nWin paper everything claim me ask. Wear couple care reveal. Consider author produce however part.",
+        "bio": "True friend tough form organization free then medical. Say hotel reason accept. Rather whom sing."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
