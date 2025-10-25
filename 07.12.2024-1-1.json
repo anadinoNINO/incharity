@@ -1,0 +1,25 @@
+{
+    "name": "Christina Parker",
+    "age": 67,
+    "address": {
+        "street": "Deborah Cliff",
+        "city": "North Courtneyburgh",
+        "state": "Maine",
+        "zip": "97969"
+    },
+    "contact": {
+        "phone": "745.332.3643x7383",
+        "servicePhone": "800189055"
+    },
+    "birthday": "1958-22-03",
+    "ip": "110.34.118.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Education heavy space price simply notice. Cold keep create let information could. Thought heart all.\nChallenge huge growth such. Say party soon show quickly prevent so.",
+        "bio": "Great sound yeah edge sister. Way fact situation. Important whom your thank turn mouth.\nSome nothing send least star back.\nUpon just cultural explain."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
